@@ -18,7 +18,7 @@ I am a **Senior Game Developer** and **Team Lead** working in the mobile gaming 
 ### 📫 Get In Touch
 
 * **LinkedIn:** [Sercan Cengiz](https://www.linkedin.com/in/sercan-cengiz/)
-* **Email:** [contact.sercancengiz@gmail.com](mailto:contact.sercancengiz@gmail.com)
+* **Email:** [support.qapitall@gmail.com](mailto:support.qapitall@gmail.com)
 
 ---
 *I believe coding is not just a job, but a craft that requires continuous learning and sharing.*
